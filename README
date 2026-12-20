@@ -1,0 +1,64 @@
+# Netflix Content Analysis Dashboard | Excel
+
+An Excel dashboard project exploring the Netflix titles dataset. The workbook includes source data, a PivotTable sheet and a dashboard for reviewing the catalogue.
+
+## Project overview
+
+The goal of this project is to practise data analysis and dashboard building in Microsoft Excel using Netflix movie and TV show records.
+
+## Dataset
+
+The workbook contains **8,809 title records** in the `netflix_titles` sheet. Fields include:
+
+- Title and content type (Movie or TV Show)
+- Director and cast
+- Country
+- Date added and release year
+- Rating and duration
+- Listed genres (`listed_in`)
+- Description and a derived `Year Added` field
+
+*Note: These records describe a dataset snapshot, not Netflix's live catalogue.*
+
+## Workbook structure
+
+| Worksheet | Contents |
+| --- | --- |
+| `netflix_titles` | Source records and `Year Added` column |
+| `pivot` | PivotTable summaries |
+| `DashBoard` | Netflix Content Analysis Dashboard |
+
+## Tools and techniques
+
+- Microsoft Excel
+- PivotTables
+- Dashboard design and data visualisation
+- Data categorisation and time-based analysis
+
+## How to view the dashboard
+
+1. Download `Netflix Sales Dashboard  Excel.xlsx` from this repository.
+2. Open the workbook in **Microsoft Excel**.
+3. Go to the **DashBoard** worksheet.
+4. Explore the summaries and any available chart filters or slicers.
+
+## Dashboard screenshot
+
+A screenshot can be added to `screenshots/dashboard.png` and displayed here:
+
+<!-- After uploading screenshots/dashboard.png, remove this comment and uncomment the next line. -->
+<!-- ![Netflix Excel Dashboard](screenshots/dashboard.png) -->
+
+## Project files
+
+- `Netflix Sales Dashboard  Excel.xlsx` : completed Excel workbook
+- `README.md` : project documentation
+- `screenshots/dashboard.png` : optional dashboard image (add separately)
+
+## Author
+
+**Ankita Gaikwad**  
+GitHub: [gaikwadankita1703-hue](https://github.com/gaikwadankita1703-hue)
+
+---
+*This is an independent learning and portfolio project; it is not affiliated with Netflix.*
